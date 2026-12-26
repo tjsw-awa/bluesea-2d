@@ -1,0 +1,25 @@
+{
+  "name": "bluesea-2d",
+  "version": "0.1.0",
+  "description": "BlueSea 2D — a dependency-free 2D game engine for HTML5 Canvas (ES modules): fixed-step loop, scenes, input, touch, sprites, tile maps, collision, camera, canvas UI, procedural audio, particles, asset loading.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "engine/index.js",
+  "exports": {
+    ".": "./engine/index.js"
+  },
+  "files": [
+    "engine",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "game-engine",
+    "canvas",
+    "2d",
+    "pixel-art",
+    "es-modules",
+    "zero-dependencies"
+  ]
+}

@@ -1,0 +1,31 @@
+# Build / packaging artifacts
+/dist/
+*.zip
+*.apk
+*.aab
+*.idsig
+
+# Test artifacts
+/tests/shots/
+/tests/smoke-report.json
+
+# Signing material (never commit)
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Secrets / local environment
+.env
+.env.*
+
+# Caches and OS junk
+node_modules/
+__pycache__/
+.cache/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
